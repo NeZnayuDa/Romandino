@@ -1,0 +1,55 @@
+.navbar {
+  width: 100%;
+  height: 80px;
+  padding: 0 80px 0 600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.logo {
+  position: absolute;
+  left: 110px;
+  top: 50px;
+  color: #53b85a;
+  font-size: 35px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-decoration: none;
+}
+
+.qqw1 {
+    position: relative;
+    top: 20px;
+    left: 70px;
+}
+
+.navbar-right {  font-size: 120px;
+  display: flex;
+  align-items: center;
+  gap: 90px;
+  position: relative;
+  right: 800px;
+  list-style: none;
+}
+
+.navbar-right a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 400;
+  position: relative;
+  left: 70px;
+}
+
+.contact-btn {
+  background: #53b85a;
+  padding: 12px 32px;
+  border-radius: 2px;
+  color: white;
+  font-weight: 600;
+}
